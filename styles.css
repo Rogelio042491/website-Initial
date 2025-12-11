@@ -1,0 +1,95 @@
+/* Global */
+padding: 20px;
+align-items: center;
+background: #0b1220;
+position: sticky;
+top: 0;
+}
+.logo {
+font-size: 24px;
+font-weight: 700;
+}
+.navbar nav a {
+margin-left: 18px;
+font-weight: 600;
+}
+
+
+/* Hero */
+.hero {
+display: grid;
+align-items: center;
+grid-template-columns: 1fr 1fr;
+padding: 60px 20px;
+gap: 40px;
+}
+.hero-btn {
+margin-top: 14px;
+}
+
+
+/* Buttons */
+.btn {
+display: inline-block;
+background: linear-gradient(90deg, #7c5cff, #00d4ff);
+padding: 10px 18px;
+border-radius: 10px;
+font-weight: 700;
+color: #041025;
+cursor: pointer;
+}
+
+
+/* Sections */
+section {
+padding: 50px 20px;
+max-width: 1200px;
+margin: auto;
+}
+h3 { font-size: 28px; margin-bottom: 20px; }
+
+
+/* Grid */
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+gap: 20px;
+}
+
+
+/* Cards */
+.card, .tile {
+background: rgba(255,255,255,0.04);
+padding: 20px;
+border-radius: 12px;
+transition: 0.3s;
+}
+.card:hover, .tile:hover {
+transform: translateY(-6px);
+box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+
+/* Contact */
+form {
+display: grid;
+gap: 12px;
+max-width: 500px;
+}
+input, textarea {
+width: 100%;
+padding: 12px;
+border-radius: 10px;
+border: none;
+background: rgba(255,255,255,0.05);
+color: white;
+}
+textarea { height: 120px; }
+
+
+/* Footer */
+footer {
+text-align: center;
+padding: 20px;
+color: #94a3b8;
+}
